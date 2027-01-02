@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T11:53:46Z",
+ "mode": "full",
+ "products": {
+  "refc-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0900Z",
+   "held_key": "v1-20270102T1100Z-20270102T0900Z"
+  },
+  "prate-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0900Z",
+   "held_key": "v1-20270102T1100Z-20270102T0900Z"
+  },
+  "gust-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  },
+  "air-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  },
+  "dew-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  },
+  "feels-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  },
+  "smoke-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  },
+  "cape-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  },
+  "snod-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  },
+  "wspd-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  },
+  "wind-rrfs-ak": {
+   "tile_key": "v1-20270102T1200Z-20270102T0600Z",
+   "held_key": "v1-20270102T1100Z-20270102T0600Z"
+  }
+ }
+}

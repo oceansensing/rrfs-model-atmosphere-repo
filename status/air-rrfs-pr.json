@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "air-rrfs-pr",
+ "title": "RRFS over Puerto Rico: 2 m air temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:06Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "air-rrfs-pr.json": {
+   "bytes": 1108398,
+   "sha256": "17bc484734ac7fe26533e366a7bf162ab0eb70b75809572391a7ed991108ef41"
+  },
+  "air-rrfs-pr.v20270102T1100Z.json": {
+   "bytes": 1100226
+  },
+  "air-rrfs-pr.v20270102T1200Z.json": {
+   "bytes": 1100809
+  }
+ }
+}

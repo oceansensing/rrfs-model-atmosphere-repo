@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "cape-rrfs-ak",
+ "title": "RRFS over Alaska: convective available potential energy, the lowest 255 hPa",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "cape-rrfs-ak.json": {
+   "bytes": 130953,
+   "sha256": "48a15ca07391d8813e364793c239f399d868ee93d166ec2d744bed67f3c7e896"
+  },
+  "cape-rrfs-ak.v20270102T1200Z.json": {
+   "bytes": 123314
+  }
+ },
+ "tiles": {
+  "tiles-cape-rrfs-ak": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

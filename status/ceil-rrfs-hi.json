@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "ceil-rrfs-hi",
+ "title": "RRFS over Hawaii: cloud ceiling above the ground",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:00Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "ceil-rrfs-hi.json": {
+   "bytes": 540021,
+   "sha256": "c30cf73d1738fe64a815920a3eba00d30ae4db33a88fb61a970f24a3f6e8dbfc"
+  },
+  "ceil-rrfs-hi.v20270102T1100Z.json": {
+   "bytes": 530251
+  },
+  "ceil-rrfs-hi.v20270102T1200Z.json": {
+   "bytes": 532366
+  }
+ }
+}

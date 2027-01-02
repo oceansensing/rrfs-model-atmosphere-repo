@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "wind-rrfs-ak",
+ "title": "RRFS over Alaska: 10 m wind",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "wind-rrfs-ak.json": {
+   "bytes": 512933,
+   "sha256": "497e65ee4bff79e2f4e7e904bac8fef44d85b2c79f982a2049e4ac9f20e7d3b7"
+  },
+  "wind-rrfs-ak.v20270102T1200Z.json": {
+   "bytes": 497655
+  }
+ },
+ "tiles": {
+  "tiles-wind-rrfs-ak": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

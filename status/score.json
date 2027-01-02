@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "score",
+ "title": "HRRR and RRFS over the lower 48 states, scored a day at a time",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-01T19:55:42Z",
+ "hour": "2027-01-01T18:00:00Z",
+ "modelRun": null,
+ "source": "NOAA NCEP HRRR and RRFS; NOAA aviation weather reports (METAR); NOAA NSSL MRMS",
+ "hours": [
+  "2027-01-01T18:00:00Z"
+ ],
+ "files": {
+  "hrrr-rrfs-score.2026-12-30.json": {
+   "bytes": 12021
+  },
+  "hrrr-rrfs-score.2026-12-31.json": {
+   "bytes": 11932
+  },
+  "hrrr-rrfs-score.json": {
+   "bytes": 3760,
+   "sha256": "69a7d56b9d087d55ba18b645fec6da85e458f84eb94f7c84917e4b890102a3bf"
+  }
+ }
+}

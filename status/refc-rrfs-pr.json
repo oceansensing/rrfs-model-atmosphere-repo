@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "refc-rrfs-pr",
+ "title": "RRFS over Puerto Rico: forecast radar: composite reflectivity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:06Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T09:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "refc-rrfs-pr.json": {
+   "bytes": 818482,
+   "sha256": "e50918c9d45125f133ec1e9c41c7d703ce9e49626b3179c27cbdd1f0c5443cfd"
+  },
+  "refc-rrfs-pr.v20270102T1100Z.json": {
+   "bytes": 809792
+  },
+  "refc-rrfs-pr.v20270102T1200Z.json": {
+   "bytes": 810827
+  }
+ }
+}

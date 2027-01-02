@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "snod-rrfs-ak",
+ "title": "RRFS over Alaska: snow depth",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "snod-rrfs-ak.json": {
+   "bytes": 238066,
+   "sha256": "16d1b381909a76b8d4762e01388c088b879e1d373bf79e012837fa07a86ba929"
+  },
+  "snod-rrfs-ak.v20270102T1200Z.json": {
+   "bytes": 230427
+  }
+ },
+ "tiles": {
+  "tiles-snod-rrfs-ak": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

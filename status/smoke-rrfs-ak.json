@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "smoke-rrfs-ak",
+ "title": "RRFS over Alaska: smoke near the ground",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "smoke-rrfs-ak.json": {
+   "bytes": 136027,
+   "sha256": "0267b05983991ffb29d02644b6d101ab06bc41349fd0036ca27c35e4b1c5f0cc"
+  },
+  "smoke-rrfs-ak.v20270102T1200Z.json": {
+   "bytes": 128322
+  }
+ },
+ "tiles": {
+  "tiles-smoke-rrfs-ak": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

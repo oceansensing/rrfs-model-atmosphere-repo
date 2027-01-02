@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "feels-rrfs-ak",
+ "title": "RRFS over Alaska: feels-like temperature, by NWS's wind chill and heat index",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "feels-rrfs-ak.json": {
+   "bytes": 302431,
+   "sha256": "f007426195e3881f957ef300f18f267b13a43f82af22adaadcb064b921454153"
+  },
+  "feels-rrfs-ak.v20270102T1200Z.json": {
+   "bytes": 294726
+  }
+ },
+ "tiles": {
+  "tiles-feels-rrfs-ak": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "wind-rrfs-pr",
+ "title": "RRFS over Puerto Rico: 10 m wind",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:06Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "wind-rrfs-pr.json": {
+   "bytes": 2130461,
+   "sha256": "d4ac08fd84115fe69c201ac4c521c0f5e6e8548a027deb8fe80881bc8970e44f"
+  },
+  "wind-rrfs-pr.v20270102T1100Z.json": {
+   "bytes": 2106718
+  },
+  "wind-rrfs-pr.v20270102T1200Z.json": {
+   "bytes": 2115151
+  }
+ }
+}

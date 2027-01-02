@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "prate-rrfs-ak",
+ "title": "RRFS over Alaska: precipitation rate",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T09:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "prate-rrfs-ak.json": {
+   "bytes": 159634,
+   "sha256": "1eaed038f4e4676b14690cb72083e2a7d730318cf54a115931c0308b9a40aeef"
+  },
+  "prate-rrfs-ak.v20270102T1200Z.json": {
+   "bytes": 151929
+  }
+ },
+ "tiles": {
+  "tiles-prate-rrfs-ak": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "gust-rrfs-ak",
+ "title": "RRFS over Alaska: wind gusts at the surface",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "gust-rrfs-ak.json": {
+   "bytes": 244527,
+   "sha256": "6924f74d130e7e1795d8ecff5c48db92ab317d2f3b14d2125811e1fcc21aa0c7"
+  },
+  "gust-rrfs-ak.v20270102T1200Z.json": {
+   "bytes": 236888
+  }
+ },
+ "tiles": {
+  "tiles-gust-rrfs-ak": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

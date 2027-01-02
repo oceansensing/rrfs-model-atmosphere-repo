@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "feels-rrfs-pr",
+ "title": "RRFS over Puerto Rico: feels-like temperature, by NWS's wind chill and heat index",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:06Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "feels-rrfs-pr.json": {
+   "bytes": 1108502,
+   "sha256": "8ed051aefe365676ebe2d321190e8d50aecfcd116afa740c054cac9b68a79ada"
+  },
+  "feels-rrfs-pr.v20270102T1100Z.json": {
+   "bytes": 1098956
+  },
+  "feels-rrfs-pr.v20270102T1200Z.json": {
+   "bytes": 1100781
+  }
+ }
+}

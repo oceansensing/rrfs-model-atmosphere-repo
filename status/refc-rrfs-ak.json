@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "refc-rrfs-ak",
+ "title": "RRFS over Alaska: forecast radar: composite reflectivity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:13Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T09:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "refc-rrfs-ak.json": {
+   "bytes": 204188,
+   "sha256": "7a9ebd90ff92b832b9faa83df480e9347ec95a047245d64d4a5c6188fb81deba"
+  },
+  "refc-rrfs-ak.v20270102T1200Z.json": {
+   "bytes": 196549
+  }
+ },
+ "tiles": {
+  "tiles-refc-rrfs-ak": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

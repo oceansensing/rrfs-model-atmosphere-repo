@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "prate-rrfs-pr",
+ "title": "RRFS over Puerto Rico: precipitation rate",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:06Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T09:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "prate-rrfs-pr.json": {
+   "bytes": 652405,
+   "sha256": "e7e0e1439f6703ea2c56470eee54c5685c1af1ac7992658a771e52c53af2b366"
+  },
+  "prate-rrfs-pr.v20270102T1100Z.json": {
+   "bytes": 637928
+  },
+  "prate-rrfs-pr.v20270102T1200Z.json": {
+   "bytes": 644684
+  }
+ }
+}

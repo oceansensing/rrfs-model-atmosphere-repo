@@ -1,0 +1,698 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2027-01-02T11:54:34Z",
+ "mode": "full",
+ "run": {
+  "id": "53293433395",
+  "url": "https://github.com/oceansensing/rrfs-model-atmosphere-repo/actions/runs/53293433395"
+ },
+ "schedule": {
+  "crons": [
+   "50 * * * *"
+  ],
+  "longestGapHours": 1.0
+ },
+ "products": {
+  "refc-rrfs-hi": {
+   "title": "RRFS over Hawaii: forecast radar: composite reflectivity",
+   "roots": [
+    "refc-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T09:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "prate-rrfs-hi": {
+   "title": "RRFS over Hawaii: precipitation rate",
+   "roots": [
+    "prate-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T09:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "gust-rrfs-hi": {
+   "title": "RRFS over Hawaii: wind gusts at the surface",
+   "roots": [
+    "gust-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "vis-rrfs-hi": {
+   "title": "RRFS over Hawaii: visibility at the surface",
+   "roots": [
+    "vis-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "air-rrfs-hi": {
+   "title": "RRFS over Hawaii: 2 m air temperature",
+   "roots": [
+    "air-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "dew-rrfs-hi": {
+   "title": "RRFS over Hawaii: 2 m dew point",
+   "roots": [
+    "dew-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "feels-rrfs-hi": {
+   "title": "RRFS over Hawaii: feels-like temperature, by NWS's wind chill and heat index",
+   "roots": [
+    "feels-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "ceil-rrfs-hi": {
+   "title": "RRFS over Hawaii: cloud ceiling above the ground",
+   "roots": [
+    "ceil-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "cape-rrfs-hi": {
+   "title": "RRFS over Hawaii: convective available potential energy, the lowest 255 hPa",
+   "roots": [
+    "cape-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "wspd-rrfs-hi": {
+   "title": "RRFS over Hawaii: 10 m wind speed",
+   "roots": [
+    "wspd-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "wind-rrfs-hi": {
+   "title": "RRFS over Hawaii: 10 m wind",
+   "roots": [
+    "wind-rrfs-hi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "refc-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: forecast radar: composite reflectivity",
+   "roots": [
+    "refc-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T09:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "prate-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: precipitation rate",
+   "roots": [
+    "prate-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T09:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "gust-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: wind gusts at the surface",
+   "roots": [
+    "gust-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "vis-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: visibility at the surface",
+   "roots": [
+    "vis-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "air-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: 2 m air temperature",
+   "roots": [
+    "air-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "dew-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: 2 m dew point",
+   "roots": [
+    "dew-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "feels-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: feels-like temperature, by NWS's wind chill and heat index",
+   "roots": [
+    "feels-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "ceil-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: cloud ceiling above the ground",
+   "roots": [
+    "ceil-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "cape-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: convective available potential energy, the lowest 255 hPa",
+   "roots": [
+    "cape-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "wspd-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: 10 m wind speed",
+   "roots": [
+    "wspd-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "wind-rrfs-pr": {
+   "title": "RRFS over Puerto Rico: 10 m wind",
+   "roots": [
+    "wind-rrfs-pr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "refc-rrfs-ak": {
+   "title": "RRFS over Alaska: forecast radar: composite reflectivity",
+   "roots": [
+    "refc-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T09:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "prate-rrfs-ak": {
+   "title": "RRFS over Alaska: precipitation rate",
+   "roots": [
+    "prate-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T09:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "gust-rrfs-ak": {
+   "title": "RRFS over Alaska: wind gusts at the surface",
+   "roots": [
+    "gust-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "air-rrfs-ak": {
+   "title": "RRFS over Alaska: 2 m air temperature",
+   "roots": [
+    "air-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "dew-rrfs-ak": {
+   "title": "RRFS over Alaska: 2 m dew point",
+   "roots": [
+    "dew-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "feels-rrfs-ak": {
+   "title": "RRFS over Alaska: feels-like temperature, by NWS's wind chill and heat index",
+   "roots": [
+    "feels-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "smoke-rrfs-ak": {
+   "title": "RRFS over Alaska: smoke near the ground",
+   "roots": [
+    "smoke-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "cape-rrfs-ak": {
+   "title": "RRFS over Alaska: convective available potential energy, the lowest 255 hPa",
+   "roots": [
+    "cape-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "snod-rrfs-ak": {
+   "title": "RRFS over Alaska: snow depth",
+   "roots": [
+    "snod-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "wspd-rrfs-ak": {
+   "title": "RRFS over Alaska: 10 m wind speed",
+   "roots": [
+    "wspd-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "wind-rrfs-ak": {
+   "title": "RRFS over Alaska: 10 m wind",
+   "roots": [
+    "wind-rrfs-ak.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-02T11:54:34Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T06:00:00Z",
+   "source": "NOAA NCEP RRFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.09,
+   "nearestOffsetHours": -0.09
+  },
+  "score": {
+   "title": "HRRR and RRFS over the lower 48 states, scored a day at a time",
+   "roots": [
+    "hrrr-rrfs-score.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T11:54:34Z",
+   "updated": "2027-01-01T19:55:42Z",
+   "hour": "2027-01-01T18:00:00Z",
+   "modelRun": null,
+   "source": "NOAA NCEP HRRR and RRFS; NOAA aviation weather reports (METAR); NOAA NSSL MRMS",
+   "hours": [
+    "2027-01-01T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 17.91,
+   "nearestOffsetHours": 17.91
+  }
+ }
+}

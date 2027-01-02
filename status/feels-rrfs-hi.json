@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "feels-rrfs-hi",
+ "title": "RRFS over Hawaii: feels-like temperature, by NWS's wind chill and heat index",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:00Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "feels-rrfs-hi.json": {
+   "bytes": 466168,
+   "sha256": "c12760a09233686f6a36574933fe3d43a5c737e4c1107d5cecc2fe403f158d1c"
+  },
+  "feels-rrfs-hi.v20270102T1100Z.json": {
+   "bytes": 457029
+  },
+  "feels-rrfs-hi.v20270102T1200Z.json": {
+   "bytes": 458447
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "cape-rrfs-pr",
+ "title": "RRFS over Puerto Rico: convective available potential energy, the lowest 255 hPa",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:06Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "cape-rrfs-pr.json": {
+   "bytes": 868700,
+   "sha256": "8c479789c9ab1fcb5f85cd2aef7e56a99ba52d489700fd316702a3e791f61d00"
+  },
+  "cape-rrfs-pr.v20270102T1100Z.json": {
+   "bytes": 869261
+  },
+  "cape-rrfs-pr.v20270102T1200Z.json": {
+   "bytes": 861045
+  }
+ }
+}

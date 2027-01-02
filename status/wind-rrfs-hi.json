@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "wind-rrfs-hi",
+ "title": "RRFS over Hawaii: 10 m wind",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:00Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T06:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "wind-rrfs-hi.json": {
+   "bytes": 926387,
+   "sha256": "92a3383fc2426a484dfee3453bebe096a179a073f834823cc0a44125d7052246"
+  },
+  "wind-rrfs-hi.v20270102T1100Z.json": {
+   "bytes": 915374
+  },
+  "wind-rrfs-hi.v20270102T1200Z.json": {
+   "bytes": 911077
+  }
+ }
+}

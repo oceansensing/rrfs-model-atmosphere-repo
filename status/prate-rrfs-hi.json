@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "prate-rrfs-hi",
+ "title": "RRFS over Hawaii: precipitation rate",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:54:34Z",
+ "began": "2027-01-02T11:54:00Z",
+ "updated": "2027-01-02T11:54:34Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T09:00:00Z",
+ "source": "NOAA NCEP RRFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "prate-rrfs-hi.json": {
+   "bytes": 248162,
+   "sha256": "1a488bcdf026ab63bd87860492e83048871ea894e7b09aec1bc5295b30688162"
+  },
+  "prate-rrfs-hi.v20270102T1100Z.json": {
+   "bytes": 241116
+  },
+  "prate-rrfs-hi.v20270102T1200Z.json": {
+   "bytes": 240441
+  }
+ }
+}
